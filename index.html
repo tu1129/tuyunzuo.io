@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuyunzuo Portfolio | 資工 x 攝影 x 學生自治</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@400;700&display=swap');
+        .font-serif-tc { font-family: 'Noto Serif TC', serif; }
+        .font-sans-tc { font-family: 'Noto Sans TC', sans-serif; }
+    </style>
+</head>
+<body class="font-sans-tc bg-white text-gray-900">
+
+    <nav class="sticky top-0 bg-white/80 backdrop-blur-md border-b z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tighter">TUYUNZUO.IO</div>
+            <div class="space-x-6 hidden md:flex text-sm font-medium">
+                <a href="#governance" class="hover:text-blue-600 transition">學生自治</a>
+                <a href="#photography" class="hover:text-blue-600 transition">攝影作品</a>
+                <a href="#cs-projects" class="hover:text-blue-600 transition">資工專題</a>
+            </div>
+            <div class="md:hidden text-xs text-gray-400 font-mono">SCROLL ↓</div>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto px-6 py-24 text-center">
+        <h1 class="text-5xl md:text-6xl font-bold mb-6 tracking-tight">橫跨社會參與、<br>影像敘事與資訊工程。</h1>
+        <p class="text-lg text-gray-600 max-w-xl mx-auto">
+            我是 [你的名字]，一名資工系學生。在這裡，我紀錄學生自治的思考、捕捉快門下的瞬間，並實踐程式邏輯。
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-32 pb-24">
+
+        <section id="governance" class="max-w-3xl mx-auto">
+            <div class="border-t-4 border-black pt-2 mb-12">
+                <h2 class="font-serif-tc text-3xl">THE ADVOCATE <span class="text-sm font-sans block text-gray-500 uppercase tracking-widest mt-1 font-normal">Student Government & Society</span></h2>
+            </div>
+            <div class="space-y-12">
+                <article class="group cursor-pointer">
+                    <p class="text-xs text-blue-600 font-bold mb-2 uppercase tracking-wider italic">Featured Article</p>
+                    <h3 class="text-2xl font-bold group-hover:text-blue-700 transition mb-3">為什麼資工系學生應該關注學生權益？</h3>
+                    <p class="text-gray-600 leading-relaxed line-clamp-3">
+                        在這裡你會寫下關於學生自治的文章摘要。這部分的介面模仿電子報的簡潔感，大標題搭配適當的留白，讓閱讀重心回歸文字本身...
+                    </p>
+                    <div class="mt-4 text-sm font-bold border-b border-black inline-block pb-1">READ FULL STORY</div>
+                </article>
+                <hr class="border-gray-200">
+                <article>
+                    <h3 class="text-xl font-bold mb-2 uppercase">近期動態：自治組織與校園對話</h3>
+                    <p class="text-gray-500 text-sm mb-2">MARCH 08, 2026</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="photography">
+            <div class="flex justify-between items-end mb-8">
+                <h2 class="text-3xl font-bold tracking-tight">光影紀實</h2>
+                <span class="text-gray-400 text-sm">PHOTOGRAPHY</span>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                <div class="aspect-[3/4] bg-gray-100 overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1000" class="object-cover w-full h-full transition duration-500 group-hover:scale-110" alt="Camera">
+                </div>
+                <div class="aspect-[3/4] bg-gray-100 overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?q=80&w=1000" class="object-cover w-full h-full transition duration-500 group-hover:scale-110" alt="Street">
+                </div>
+                <div class="aspect-[3/4] bg-gray-100 overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000" class="object-cover w-full h-full transition duration-500 group-hover:scale-110" alt="Nature">
+                </div>
+            </div>
+        </section>
+
+        <section id="cs-projects">
+            <div class="bg-zinc-900 text-white rounded-3xl p-8 md:p-12">
+                <h2 class="text-3xl font-mono mb-8 font-bold">&lt;CODE_LOG /&gt;</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="border-l border-zinc-700 pl-6">
+                        <h3 class="text-xl font-bold mb-2">tuyunzuo.io</h3>
+                        <p class="text-zinc-400 text-sm mb-4">使用 Tailwind CSS 與 GitHub Pages 構建的響應式個人作品集網站。實現了電子報與相簿雙排版邏輯。</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-xs bg-zinc-800 px-3 py-1 rounded-full hover:bg-white hover:text-black transition uppercase">Repo</a>
+                            <a href="#" class="text-xs bg-zinc-800 px-3 py-1 rounded-full hover:bg-white hover:text-black transition uppercase">Dev Log</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t py-12 text-center text-gray-400 text-sm">
+        <p>© 2026 TUYUNZUO. Created with GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
